@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+chb01/
+chb02/
+chb03/
+chb04/
+chb05/
+
+*.edf
+*.npy
+*.pkl
+.DS_Store

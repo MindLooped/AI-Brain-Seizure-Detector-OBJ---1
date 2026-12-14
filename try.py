@@ -1,1 +1,1 @@
-print("hello world")jnfs
+print("hello world")
